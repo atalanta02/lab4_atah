@@ -21,3 +21,6 @@
 2. Second step
 
 [Visit GitHub](https://github.com)
+
+## Add Partner's Conntribution
+Added by Andile
